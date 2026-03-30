@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajasthan College Education Portal - Government of Rajasthan</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Rajasthan College Portal</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#colleges" class="nav-link">Colleges</a></li>
+                <li class="nav-item"><a href="#courses" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="#admissions" class="nav-link">Admissions</a></li>
+                <li class="nav-item"><a href="#results" class="nav-link">Results</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">Welcome to Rajasthan College Education Portal</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Empowering Students with Quality Higher Education</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                <button class="btn btn-primary" onclick="document.getElementById('colleges').scrollIntoView({behavior: 'smooth'})">Explore Colleges</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('admissions').scrollIntoView({behavior: 'smooth'})">Start Admission</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-cards">
+                <div class="card card-1">
+                    <i class="fas fa-book"></i>
+                    <p>500+ Colleges</p>
+                </div>
+                <div class="card card-2">
+                    <i class="fas fa-users"></i>
+                    <p>100,000+ Students</p>
+                </div>
+                <div class="card card-3">
+                    <i class="fas fa-award"></i>
+                    <p>Quality Education</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card" data-count="500">
+                <h3>500+</h3>
+                <p>Affiliated Colleges</p>
+            </div>
+            <div class="stat-card" data-count="2500">
+                <h3>2,500+</h3>
+                <p>Active Programs</p>
+            </div>
+            <div class="stat-card" data-count="50000">
+                <h3>50,000+</h3>
+                <p>Annual Admissions</p>
+            </div>
+            <div class="stat-card" data-count="150000">
+                <h3>1,50,000+</h3>
+                <p>Active Students</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section class="search-section">
+        <div class="search-container">
+            <h2>Find Your Perfect College</h2>
+            <div class="search-filters">
+                <input type="text" id="collegeSearch" placeholder="Search colleges by name..." class="search-input">
+                <select id="districtFilter" class="filter-select">
+                    <option value="">All Districts</option>
+                    <option value="jaipur">Jaipur</option>
+                    <option value="ajmer">Ajmer</option>
+                    <option value="udaipur">Udaipur</option>
+                    <option value="jodhpur">Jodhpur</option>
+                    <option value="bikaner">Bikaner</option>
+                </select>
+                <select id="streamFilter" class="filter-select">
+                    <option value="">All Streams</option>
+                    <option value="science">Science</option>
+                    <option value="commerce">Commerce</option>
+                    <option value="arts">Arts</option>
+                    <option value="engineering">Engineering</option>
+                </select>
+                <button class="btn btn-search">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </section>
+
+    <!-- Colleges Section -->
+    <section id="colleges" class="colleges-section">
+        <h2>Featured Colleges</h2>
+        <div class="colleges-grid" id="collegesGrid">
+            <!-- Dynamically populated -->
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+        <h2>Popular Courses</h2>
+        <div class="courses-tabs">
+            <button class="tab-btn active" data-tab="ug">Undergraduate</button>
+            <button class="tab-btn" data-tab="pg">Postgraduate</button>
+            <button class="tab-btn" data-tab="diploma">Diploma</button>
+        </div>
+        <div class="courses-grid" id="coursesGrid">
+            <!-- Dynamically populated -->
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section id="admissions" class="admissions-section">
+        <h2>Admission Process</h2>
+        <div class="admission-timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker">1</div>
+                <h3>Register Online</h3>
+                <p>Create your account and complete registration</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">2</div>
+                <h3>Fill Application</h3>
+                <p>Fill detailed application form with documents</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">3</div>
+                <h3>Merit List</h3>
+                <p>Check your merit position and rank</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">4</div>
+                <h3>Counselling</h3>
+                <p>Attend online counselling sessions</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-marker">5</div>
+                <h3>Admission</h3>
+                <p>Complete admission and fees payment</p>
+            </div>
+        </div>
+        <div class="admission-form">
+            <h3>Quick Application</h3>
+            <form id="admissionForm" class="form-grid">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Mobile Number" required>
+                <select required>
+                    <option value="">Select Stream</option>
+                    <option value="science">Science</option>
+                    <option value="commerce">Commerce</option>
+                    <option value="arts">Arts</option>
+                </select>
+                <input type="number" placeholder="12th Percentage" required>
+                <input type="text" placeholder="Preferred College" required>
+                <button type="submit" class="btn btn-primary" style="grid-column: 1/-1;">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results-section">
+        <h2>Check Results & Merit Lists</h2>
+        <div class="results-container">
+            <div class="results-search">
+                <h3>Check Your Merit Position</h3>
+                <input type="text" id="rollNumber" placeholder="Enter Your Roll Number" class="search-input">
+                <button class="btn btn-primary" onclick="checkResults()">Check Results</button>
+            </div>
+            <div id="resultDisplay" class="result-card hidden">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Updates Section -->
+    <section class="news-section">
+        <h2>Latest News & Updates</h2>
+        <div class="news-grid" id="newsGrid">
+            <!-- Dynamically populated -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Address</h3>
+                    <p>Department of Higher Education<br>Rajasthan Secretariat, Jaipur - 302001</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+91 141-2383351<br>+91 141-2383352</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>info@rajcollege.gov.in<br>admissions@rajcollege.gov.in</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+                </div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Portal</h4>
+                <p>Government of Rajasthan's official portal for college admissions and education information.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#colleges">Colleges</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#admissions">Admissions</a></li>
+                    <li><a href="#results">Results</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Government of Rajasthan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/admission.js"></script>
+    <script src="js/interactive.js"></script>
+</body>
+</html>
